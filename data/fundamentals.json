@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:54:18Z",
+  "generated_at": "2026-12-22T04:00:24Z",
   "methodology": {
     "fcf": "OCF - capex",
     "fcf_yield": "latest annual FCF / current market cap only when financial and market currencies match",
@@ -23,7 +23,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.3,
+        "fcf_yield_pct": 2.85,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -101,7 +101,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.12,
+        "fcf_yield_pct": 1.97,
         "fcf_cagr_available_pct": 4.04,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -168,7 +168,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.24,
+        "fcf_yield_pct": 2.05,
         "fcf_cagr_available_pct": 6.88,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -235,7 +235,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 0.28,
+        "fcf_yield_pct": 0.26,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -302,7 +302,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.68,
+        "fcf_yield_pct": 2.5,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -380,7 +380,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 1.58,
+        "fcf_yield_pct": 1.41,
         "fcf_cagr_available_pct": 18.17,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -447,7 +447,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 6.72,
+        "fcf_yield_pct": 6.52,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -525,7 +525,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 5.44,
+        "fcf_yield_pct": 4.9,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -603,7 +603,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.68,
+        "fcf_yield_pct": 2.41,
         "fcf_cagr_available_pct": 4.25,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -670,7 +670,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 1.01,
+        "fcf_yield_pct": 0.88,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -748,7 +748,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 1.74,
+        "fcf_yield_pct": 1.46,
         "fcf_cagr_available_pct": 111.7,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -815,7 +815,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.84,
+        "fcf_yield_pct": 2.51,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -893,7 +893,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": -2.09,
+        "fcf_yield_pct": -1.84,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -960,7 +960,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 0.55,
+        "fcf_yield_pct": 0.48,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1038,7 +1038,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 0.42,
+        "fcf_yield_pct": 0.4,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1116,7 +1116,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 1.77,
+        "fcf_yield_pct": 1.67,
         "fcf_cagr_available_pct": 37.49,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1183,7 +1183,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 1.27,
+        "fcf_yield_pct": 1.18,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1261,7 +1261,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 4.12,
+        "fcf_yield_pct": 3.89,
         "fcf_cagr_available_pct": 11.93,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1328,7 +1328,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.05,
+        "fcf_yield_pct": 2.8,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1406,7 +1406,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 4.02,
+        "fcf_yield_pct": 3.78,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1473,7 +1473,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 4.74,
+        "fcf_yield_pct": 4.77,
         "fcf_cagr_available_pct": 5.81,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1540,7 +1540,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 0.49,
+        "fcf_yield_pct": 0.51,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1685,7 +1685,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.54,
+        "fcf_yield_pct": 3.53,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1763,7 +1763,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.39,
+        "fcf_yield_pct": 2.4,
         "fcf_cagr_available_pct": -6.64,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1830,7 +1830,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.21,
+        "fcf_yield_pct": 3.19,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1908,7 +1908,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.12,
+        "fcf_yield_pct": 3.22,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -1986,7 +1986,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 2.55,
+        "fcf_yield_pct": 2.35,
         "fcf_cagr_available_pct": -3.07,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -2053,7 +2053,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.37,
+        "fcf_yield_pct": 3.13,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -2131,7 +2131,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 3.34,
+        "fcf_yield_pct": 3.09,
         "fcf_cagr_available_pct": 20.69,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -2198,7 +2198,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 4.82,
+        "fcf_yield_pct": 4.58,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -2276,7 +2276,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": 1.83,
+        "fcf_yield_pct": 1.78,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
@@ -2354,7 +2354,7 @@
         "financial_currency": "USD",
         "market_currency": "USD",
         "fcf_yield_currency_compatible": true,
-        "fcf_yield_pct": -1.02,
+        "fcf_yield_pct": -0.97,
         "fcf_cagr_available_pct": null,
         "fcf_per_share_cagr_available_pct": null
       },
